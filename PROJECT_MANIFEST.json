@@ -1,0 +1,16 @@
+{
+  "project": "Customer Churn Prediction",
+  "python_recommended": "3.11",
+  "dataset": "synthetic, deterministic, 5000 rows",
+  "pipeline_validated": true,
+  "tests_passed": true,
+  "components": [
+    "data generation",
+    "preprocessing pipeline",
+    "cross-validation model comparison",
+    "validation threshold selection",
+    "holdout evaluation",
+    "permutation importance",
+    "Streamlit dashboard"
+  ]
+}

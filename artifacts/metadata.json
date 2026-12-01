@@ -1,0 +1,32 @@
+{
+  "best_model": "Logistic Regression",
+  "decision_threshold": 0.5100000000000002,
+  "feature_names": [
+    "customer_age",
+    "tenure_months",
+    "contract_type",
+    "internet_service",
+    "payment_method",
+    "support_tickets_90d",
+    "service_outages_90d",
+    "monthly_usage_hours",
+    "monthly_charges",
+    "total_charges",
+    "satisfaction_score",
+    "late_payments_12m",
+    "paperless_billing",
+    "autopay_enabled",
+    "streaming_service",
+    "tech_support",
+    "family_plan",
+    "region",
+    "referrals_12m",
+    "complaints_12m"
+  ],
+  "target": "churn",
+  "random_state": 42,
+  "cv_folds": 5,
+  "selection_metric": "mean cross-validation ROC-AUC",
+  "threshold_metric": "validation F1-score",
+  "synthetic_data": true
+}
